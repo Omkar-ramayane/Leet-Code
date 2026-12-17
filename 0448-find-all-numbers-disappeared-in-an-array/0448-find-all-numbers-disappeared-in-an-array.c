@@ -3,7 +3,7 @@
  */
  
 int* findDisappearedNumbers(int* nums, int numsSize, int* returnSize) {
-    int n=1;
+   // int n=1;
     int *ans=malloc(9000000000);
     int k=0;
     int c=0;
