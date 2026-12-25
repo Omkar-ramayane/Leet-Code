@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0877-stone-game) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -560,4 +562,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
