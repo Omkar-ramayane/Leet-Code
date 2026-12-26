@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0877-stone-game) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1952-three-divisors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2235-add-two-integers) |
 | [2427-number-of-common-factors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2427-number-of-common-factors) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2427-number-of-common-factors) |
 | [2614-prime-in-diagonal](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2614-prime-in-diagonal) |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Omkar-ramayane/Leet-Code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Omkar-ramayane/Leet-Code/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -574,4 +577,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Omkar-ramayane/Leet-Code/tree/master/0672-bulb-switcher-ii) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Omkar-ramayane/Leet-Code/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
